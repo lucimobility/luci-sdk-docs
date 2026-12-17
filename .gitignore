@@ -47,3 +47,6 @@ Thumbs.db
 *.pid
 .ssh/
 .ssh/*
+
+# Dependencies (installed with npm ci from package-lock.json)
+node_modules/
