@@ -6,7 +6,7 @@
   "source": "@site/source_files/3_Packages/Messages/msgs_package.md",
   "sourceDirName": "3_Packages/Messages",
   "slug": "/Packages/Messages/msgs_package",
-  "permalink": "/luci-sdk-docs/next/Packages/Messages/msgs_package",
+  "permalink": "/ros2/docs/next/Packages/Messages/msgs_package",
   "draft": false,
   "tags": [],
   "version": "current",
@@ -14,10 +14,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "luci_grpc_interface",
-    "permalink": "/luci-sdk-docs/next/Packages/GRPC Interface/grpc_package"
+    "permalink": "/ros2/docs/next/Packages/GRPC Interface/grpc_package"
   },
   "next": {
-    "title": "luci-third-party",
-    "permalink": "/luci-sdk-docs/next/Packages/Third Party/third_party_package"
+    "title": "luci_third_party",
+    "permalink": "/ros2/docs/next/Packages/Third Party/third_party_package"
   }
 }

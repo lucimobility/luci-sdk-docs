@@ -6,18 +6,18 @@
   "source": "@site/source_files/3_Packages/Basic Teleop/teleop.md",
   "sourceDirName": "3_Packages/Basic Teleop",
   "slug": "/Packages/Basic Teleop/teleop",
-  "permalink": "/luci-sdk-docs/next/Packages/Basic Teleop/teleop",
+  "permalink": "/ros2/docs/next/Packages/Basic Teleop/teleop",
   "draft": false,
   "tags": [],
   "version": "current",
   "frontMatter": {},
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Manual Installation",
-    "permalink": "/luci-sdk-docs/next/Installation/manual-installation"
+    "title": "Moving from JFrog",
+    "permalink": "/ros2/docs/next/Installation/moving-from-jfrog"
   },
   "next": {
     "title": "luci_grpc_interface",
-    "permalink": "/luci-sdk-docs/next/Packages/GRPC Interface/grpc_package"
+    "permalink": "/ros2/docs/next/Packages/GRPC Interface/grpc_package"
   }
 }

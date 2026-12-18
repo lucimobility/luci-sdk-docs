@@ -12,7 +12,7 @@
       {
         "type": "link",
         "label": "Introduction",
-        "href": "/luci-sdk-docs/next/",
+        "href": "/ros2/docs/next/",
         "docId": "intro"
       },
       {
@@ -24,14 +24,20 @@
           {
             "type": "link",
             "label": "Quick Start",
-            "href": "/luci-sdk-docs/next/Installation/Quick-Start/",
+            "href": "/ros2/docs/next/Installation/Quick-Start/",
             "docId": "Installation/Quick-Start/quick-start"
           },
           {
             "type": "link",
             "label": "Manual Installation",
-            "href": "/luci-sdk-docs/next/Installation/manual-installation",
+            "href": "/ros2/docs/next/Installation/manual-installation",
             "docId": "Installation/manual-installation"
+          },
+          {
+            "type": "link",
+            "label": "Moving from JFrog",
+            "href": "/ros2/docs/next/Installation/moving-from-jfrog",
+            "docId": "Installation/moving-from-jfrog"
           }
         ]
       },
@@ -50,7 +56,7 @@
               {
                 "type": "link",
                 "label": "luci_basic_teleop",
-                "href": "/luci-sdk-docs/next/Packages/Basic Teleop/teleop",
+                "href": "/ros2/docs/next/Packages/Basic Teleop/teleop",
                 "docId": "Packages/Basic Teleop/teleop"
               }
             ]
@@ -64,7 +70,7 @@
               {
                 "type": "link",
                 "label": "luci_grpc_interface",
-                "href": "/luci-sdk-docs/next/Packages/GRPC Interface/grpc_package",
+                "href": "/ros2/docs/next/Packages/GRPC Interface/grpc_package",
                 "docId": "Packages/GRPC Interface/grpc_package"
               }
             ]
@@ -78,7 +84,7 @@
               {
                 "type": "link",
                 "label": "luci_messages",
-                "href": "/luci-sdk-docs/next/Packages/Messages/msgs_package",
+                "href": "/ros2/docs/next/Packages/Messages/msgs_package",
                 "docId": "Packages/Messages/msgs_package"
               }
             ]
@@ -91,8 +97,8 @@
             "items": [
               {
                 "type": "link",
-                "label": "luci-third-party",
-                "href": "/luci-sdk-docs/next/Packages/Third Party/third_party_package",
+                "label": "luci_third_party",
+                "href": "/ros2/docs/next/Packages/Third Party/third_party_package",
                 "docId": "Packages/Third Party/third_party_package"
               }
             ]
@@ -106,7 +112,7 @@
               {
                 "type": "link",
                 "label": "luci_transforms",
-                "href": "/luci-sdk-docs/next/Packages/Transforms/luci_transforms_package",
+                "href": "/ros2/docs/next/Packages/Transforms/luci_transforms_package",
                 "docId": "Packages/Transforms/luci_transforms_package"
               }
             ]
@@ -122,13 +128,13 @@
           {
             "type": "link",
             "label": "Usage Examples",
-            "href": "/luci-sdk-docs/next/Examples/examples",
+            "href": "/ros2/docs/next/Examples/examples",
             "docId": "Examples/examples"
           },
           {
             "type": "link",
             "label": "SLAM Notes",
-            "href": "/luci-sdk-docs/next/Examples/slam",
+            "href": "/ros2/docs/next/Examples/slam",
             "docId": "Examples/slam"
           }
         ]
@@ -136,19 +142,19 @@
       {
         "type": "link",
         "label": "Troubleshooting",
-        "href": "/luci-sdk-docs/next/troubleshooting",
+        "href": "/ros2/docs/next/troubleshooting",
         "docId": "troubleshooting"
       },
       {
         "type": "link",
         "label": "How to Contribute",
-        "href": "/luci-sdk-docs/next/contributing",
+        "href": "/ros2/docs/next/contributing",
         "docId": "contributing"
       },
       {
         "type": "link",
         "label": "Code of Conduct",
-        "href": "/luci-sdk-docs/next/code-of-conduct",
+        "href": "/ros2/docs/next/code-of-conduct",
         "docId": "code-of-conduct"
       }
     ]
@@ -184,6 +190,12 @@
       "description": "Note: These are instructions for installing ROS2, luci_ros2_sdk, and other system dependencies onto a native Linux system. If you installed everything using the Quick Start and Docker instructions above here, then you do not need to do any part of the installation below.",
       "sidebar": "tutorialSidebar"
     },
+    "Installation/moving-from-jfrog": {
+      "id": "Installation/moving-from-jfrog",
+      "title": "Moving from JFrog",
+      "description": "From the SDK release after v3.0.4, the LUCI ROS2 packages, Docker images and documentation are published from new locations. The old JFrog Artifactory repository and images no longer receive updates and will be shut down, so switch any machine, Dockerfile or script that uses them.",
+      "sidebar": "tutorialSidebar"
+    },
     "Installation/Quick-Start/quick-start": {
       "id": "Installation/Quick-Start/quick-start",
       "title": "Quick Start",
@@ -193,7 +205,7 @@
     "intro": {
       "id": "intro",
       "title": "Introduction",
-      "description": "The tools in this SDK make LUCI sensor information and control interfaces available to organizations and leading research institutions, allowing them to use LUCI as a research tool. To use the SDK you need a LUCI Dev Kit (a LUCI enabled wheelchair) updated to LuciCore Sandbox Edition, Version 3.0.5 or greater. If you are interested in becoming a Sandbox Partner, contact .",
+      "description": "The tools in this SDK make LUCI sensor information and control interfaces available to organizations and leading research institutions, allowing them to use LUCI as a research tool. The SDK talks to LuciCore, LUCI's safety layer: your software sends drive intent, and LuciCore decides how the machine moves safely. To use the SDK you need a LUCI Dev Kit (a LUCI enabled wheelchair) updated to LuciCore Sandbox Edition, Version 3.0.5 or greater. If you are interested in becoming a Sandbox Partner, contact .",
       "sidebar": "tutorialSidebar"
     },
     "Packages/Basic Teleop/teleop": {
@@ -216,8 +228,8 @@
     },
     "Packages/Third Party/third_party_package": {
       "id": "Packages/Third Party/third_party_package",
-      "title": "luci-third-party",
-      "description": "Wheelchair launch file",
+      "title": "luci_third_party",
+      "description": "This page covers the root lucithirdparty package and its two launch files, then summarizes the",
       "sidebar": "tutorialSidebar"
     },
     "Packages/Transforms/luci_transforms_package": {

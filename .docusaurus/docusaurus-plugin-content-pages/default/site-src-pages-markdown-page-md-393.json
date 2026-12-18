@@ -1,6 +1,6 @@
 {
   "type": "mdx",
-  "permalink": "/luci-sdk-docs/markdown-page",
+  "permalink": "/ros2/docs/markdown-page",
   "source": "@site/src/pages/markdown-page.md",
   "title": "Markdown page example",
   "description": "You don't need React to write simple standalone pages.",

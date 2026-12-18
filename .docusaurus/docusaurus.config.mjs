@@ -6,8 +6,8 @@
 export default {
   "title": "LUCI ROS2 SDK",
   "tagline": "LUCI ROS2 SDK Documentation",
-  "url": "https://lucimobility.github.io",
-  "baseUrl": "/luci-sdk-docs/",
+  "url": "https://sdk.luci.com",
+  "baseUrl": "/ros2/docs/",
   "onBrokenLinks": "throw",
   "onBrokenMarkdownLinks": "throw",
   "favicon": "img/sandbox-logo.ico",
@@ -24,22 +24,28 @@ export default {
       "classic",
       {
         "docs": {
-          "sidebarPath": "/__w/luci-ros2-sdk/luci-ros2-sdk/luci-ros2-sdk/tmp/luci-sdk-docs/sidebars.js",
+          "sidebarPath": "/home/runner/work/luci-ros2-sdk/luci-ros2-sdk/luci-ros2-sdk/tmp/luci-sdk-docs/sidebars.js",
           "path": "source_files",
           "routeBasePath": "/"
         },
         "theme": {
-          "customCss": "/__w/luci-ros2-sdk/luci-ros2-sdk/luci-ros2-sdk/tmp/luci-sdk-docs/src/css/custom.css"
+          "customCss": "/home/runner/work/luci-ros2-sdk/luci-ros2-sdk/luci-ros2-sdk/tmp/luci-sdk-docs/src/css/custom.css"
         }
       }
     ]
   ],
   "themeConfig": {
+    "colorMode": {
+      "respectPrefersColorScheme": true,
+      "defaultMode": "light",
+      "disableSwitch": false
+    },
     "navbar": {
       "title": "ROS2 SDK Documentation",
       "logo": {
         "alt": "Sandbox logo",
-        "src": "img/sandbox-logo.png"
+        "src": "img/sandbox-logo.png",
+        "srcDark": "img/sandbox-logo-dark.png"
       },
       "items": [
         {
@@ -47,6 +53,16 @@ export default {
           "position": "left",
           "dropdownItemsBefore": [],
           "dropdownItemsAfter": []
+        },
+        {
+          "href": "pathname:///",
+          "label": "LUCI SDK",
+          "position": "right"
+        },
+        {
+          "href": "https://github.com/lucimobility/luci-ros2-sdk",
+          "label": "GitHub",
+          "position": "right"
         }
       ],
       "hideOnScroll": false
@@ -259,11 +275,6 @@ export default {
           }
         }
       ]
-    },
-    "colorMode": {
-      "defaultMode": "light",
-      "disableSwitch": false,
-      "respectPrefersColorScheme": false
     },
     "docs": {
       "versionPersistence": "localStorage",

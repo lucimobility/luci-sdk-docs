@@ -125,13 +125,15 @@ Each package is published to an apt repository upon release and is added by firs
 
 If this is your first time using the LUCI ROS2 SDK repository you need to first add the repo and gpg key to you system. This informs your computer that the LUCI .deb packages exist and can be installed.
 
+If you added the repository before it moved off JFrog, follow [Moving from JFrog](./3_moving-from-jfrog.md) instead.
+
 ### Add the GPG key
 
-`curl -fsSL https://luci.jfrog.io/artifactory/api/security/keypair/ros-humble-keys/public | sudo gpg --dearmor -o /usr/share/keyrings/ros2-sdk-packages.gpg`
+`curl -fsSL https://sdk.luci.com/ros2/apt/luci-ros2-archive-keyring.gpg | sudo tee /usr/share/keyrings/luci-ros2-archive-keyring.gpg > /dev/null`
 
 ### Add the debian repository to sources file
 
-`echo "deb [signed-by=/usr/share/keyrings/ros2-sdk-packages.gpg] https://luci.jfrog.io/artifactory/ros2-sdk-packages jammy private" | sudo tee /etc/apt/sources.list.d/ros2-sdk-packages.list > /dev/null`
+`echo "deb [arch=amd64 signed-by=/usr/share/keyrings/luci-ros2-archive-keyring.gpg] https://sdk.luci.com/ros2/apt jammy main" | sudo tee /etc/apt/sources.list.d/luci-ros2.list > /dev/null`
 
 ### Install the package
 
@@ -139,11 +141,18 @@ Once you have added the repo and gpg key for the LUCI ROS2 packages you can inst
 
 ```bash
 sudo apt update
-apt install ros-humble-luci-basic-teleop
-apt install ros-humble-luci-grpc-interface
-apt install ros-humble-luci-messages
-apt install ros-humble-luci-third-party
-apt install ros-humble-luci-transforms
+sudo apt install ros-humble-luci-basic-teleop
+sudo apt install ros-humble-luci-grpc-interface
+sudo apt install ros-humble-luci-messages
+sudo apt install ros-humble-luci-third-party
+sudo apt install ros-humble-luci-transforms
+```
+
+The Third Party repo also has two stand-alone packages. They are optional, and are already installed in the SDK Docker image:
+
+```bash
+sudo apt install ros-humble-luci-full-camera-pointcloud
+sudo apt install ros-humble-twist-to-joystick-converter
 ```
 
 After each install you should see it downloaded the version of the package that matches the version number listed in the versions.json file
@@ -152,7 +161,7 @@ To check the version of a given package run
 
 `apt show [package-name]`
 
-For examble to check the basic-teleop package you would run
+For example to check the basic-teleop package you would run
 
 `apt show ros-humble-luci-messages`
 
@@ -168,7 +177,7 @@ Installed-Size: 1185 kB
 Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 5.2), ros-humble-fastcdr, ros-humble-rosidl-default-runtime, ros-humble-std-msgs
 Download-Size: 84.7 kB
 APT-Manual-Installed: yes
-APT-Sources: https://luci.jfrog.io/artifactory/ros2-sdk-packages jammy/private amd64 Packages
+APT-Sources: https://sdk.luci.com/ros2/apt jammy/main amd64 Packages
 Description: Custom Luci message types
 
 ```
@@ -181,7 +190,7 @@ LUCI is proud to have the SDK packages open-source. If you want to make specific
 2. `cd ros_ws`
 3. Make a project directory `mkdir luci_ros2/src`
 4. `cd luci_ros2/src`
-5. Clone the repositories you need. At a minimum, you will need luci_grpc_interface and luci_messages to communicate with LUCI. If you need TF, you can also clone the tf_transforms repository we provide.
+5. Clone the repositories you need. At a minimum, you will need luci_grpc_interface and luci_messages to communicate with LUCI. If you need TF, you can also clone the luci-ros2-transforms repository we provide.
    - luci-ros2-grpc - `git clone https://github.com/lucimobility/luci-ros2-grpc.git`
    - luci-ros2-msgs - `git clone https://github.com/lucimobility/luci-ros2-msgs.git`
    - luci-ros2-transforms - `git clone https://github.com/lucimobility/luci-ros2-transforms.git`
@@ -206,7 +215,7 @@ ros_ws
         └── luci-ros2-msgs
 ```
 
-> **Note: Currently only Ubuntu focal (22.04/20.04) with ROS Humble is supported. If you need support for another Linux/Ubuntu version please submit an issue card in the [SDK Repo](https://github.com/lucimobility/luci-ros2-sdk)**
+> **Note: Currently only Ubuntu Jammy & Focal (22.04/20.04) with ROS Humble is supported. If you need support for another Linux/Ubuntu version please submit an issue card in the [SDK Repo](https://github.com/lucimobility/luci-ros2-sdk)**
 
 ## Test the install
 

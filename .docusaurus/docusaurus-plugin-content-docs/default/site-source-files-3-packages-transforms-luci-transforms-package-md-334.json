@@ -6,18 +6,18 @@
   "source": "@site/source_files/3_Packages/Transforms/luci_transforms_package.md",
   "sourceDirName": "3_Packages/Transforms",
   "slug": "/Packages/Transforms/luci_transforms_package",
-  "permalink": "/luci-sdk-docs/next/Packages/Transforms/luci_transforms_package",
+  "permalink": "/ros2/docs/next/Packages/Transforms/luci_transforms_package",
   "draft": false,
   "tags": [],
   "version": "current",
   "frontMatter": {},
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "luci-third-party",
-    "permalink": "/luci-sdk-docs/next/Packages/Third Party/third_party_package"
+    "title": "luci_third_party",
+    "permalink": "/ros2/docs/next/Packages/Third Party/third_party_package"
   },
   "next": {
     "title": "Usage Examples",
-    "permalink": "/luci-sdk-docs/next/Examples/examples"
+    "permalink": "/ros2/docs/next/Examples/examples"
   }
 }
